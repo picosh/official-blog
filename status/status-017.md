@@ -33,7 +33,7 @@ This rsync rewrite has resulted in a more robust and reliable data transfer syst
 
 [tuns](https://pico.sh/tuns) gives you HTTP, TCP, TLS and UDP tunnels to localhost over SSH. It runs on [sish](https://github.com/antoniomika/sish), the open source tunneling server we maintain.
 
-Every HTTP tunnel comes with a service console, and we [rebuilt it from scratch](/ann-039-tuns-service-console). It shows requests live with formatted JSON and form bodies, inline images, "Copy as curl" and replay. Filters take quoted phrases and `-term` to exclude. WebSocket connections show every frame in both directions. Streamed responses like server-sent events are captured as they arrive, and gzip, deflate, brotli and zstd bodies are decoded.
+Every HTTP tunnel comes with a service console, and we [rebuilt it from scratch](/ann-044-tuns-service-console). It shows requests live with formatted JSON and form bodies, inline images, "Copy as curl" and replay. Filters take quoted phrases and `-term` to exclude. WebSocket connections show every frame in both directions. Streamed responses like server-sent events are captured as they arrive, and gzip, deflate, brotli and zstd bodies are decoded.
 
 You can also [ask tuns how to open a tunnel](/ann-040-tuns-commands). `ssh tuns.sh http 3000 dev` prints the ssh command for an HTTP tunnel named `dev`, and there are commands for https, tcp, sni and udp. `ssh tuns.sh script` prints a POSIX shell function so you can just type `tunnel http 3000`.
 

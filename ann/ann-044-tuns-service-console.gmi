@@ -1,6 +1,7 @@
 =: title a new service console for tuns
 =: date 2026-10-22
 =: tags ann
+=: aliases ann-039-tuns-service-console
 
 Every HTTP tunnel on tuns comes with a service console, a page that shows the requests going through your tunnel as they happen. We rebuilt it in sish, the project tuns is built on, and the new version is live on tuns.sh.
 => https://pico.sh/tuns

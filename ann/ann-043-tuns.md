@@ -3,6 +3,8 @@ title: tuns
 description: use your pico account to setup tunnels over ssh
 date: 2022-08-18
 tags: [ann]
+aliases:
+  - ann-006-tuns
 ---
 
 In hopes of making premium services more worthwhile to users, we are testing a new service called `tuns.sh`. `tuns.sh` provides HTTP(S)/TCP/TLS tunnels to localhost using SSH. Once you have a pico account (as setup on our other services) and we apply a feature flag to your user, you'll be able to login to `tuns.sh`. Here are some of things you can do with the service:
